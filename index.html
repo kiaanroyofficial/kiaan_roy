@@ -340,6 +340,13 @@
             opacity: 1;
             transform: translateY(0) scale(1);
         }
+        #view-all-modal .reveal-stagger,
+        #shortlist-modal .reveal-stagger,
+        #compare-modal .reveal-stagger,
+        #property-details-modal .reveal-stagger {
+            opacity: 1 !important;
+            transform: none !important;
+        }
 
         /* Luxurious Champagne Marquee Ribbon */
         @keyframes luxury-ticker-scroll {
@@ -1604,7 +1611,7 @@
     <!-- ========================================================= -->
     <!-- MODAL 1: VIEW ALL COLLECTIONS / SEARCH / LOCATION         -->
     <!-- ========================================================= -->
-    <div id="view-all-modal" class="fixed inset-0 z-[300] bg-[#F5F1E9] transform translate-y-full transition-transform duration-200 flex flex-col" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+    <div id="view-all-modal" class="fixed inset-0 z-[300] bg-[#F5F1E9] hidden translate-y-full transition-transform duration-200 flex-col" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
         <div class="modal-header-bar w-full bg-white/95 backdrop-blur-md border-b border-[#E8E2D8] flex justify-between items-center py-4 px-5 sm:px-8 lg:px-12 flex-shrink-0">
             <a href="#top" class="consultant-home-trigger flex items-center cursor-pointer">
                 <span class="font-serif text-[18px] font-semibold tracking-[0.06em] text-ink text-[#111111]">Kiaan Roy</span>
@@ -1665,7 +1672,7 @@
     <!-- ========================================================= -->
     <!-- MODAL 2: PROPERTY DETAILS MODAL (Preserves all IDs)       -->
     <!-- ========================================================= -->
-    <div id="property-details-modal" class="fixed inset-0 z-[400] bg-[#F5F1E9] transform translate-y-full transition-transform duration-200 flex flex-col" role="dialog" aria-modal="true" aria-labelledby="modal-prop-title">
+    <div id="property-details-modal" class="fixed inset-0 z-[400] bg-[#F5F1E9] hidden translate-y-full transition-transform duration-200 flex-col" role="dialog" aria-modal="true" aria-labelledby="modal-prop-title">
         <div class="modal-header-bar w-full bg-white/95 backdrop-blur-md border-b border-[#E8E2D8] flex justify-between items-center py-4 px-5 sm:px-8 lg:px-12 flex-shrink-0">
             <a href="#top" class="consultant-home-trigger flex items-center cursor-pointer">
                 <span class="font-serif text-[18px] font-semibold tracking-[0.06em] text-ink text-[#111111]">Kiaan Roy</span>
@@ -1785,7 +1792,7 @@
     <!-- ========================================================= -->
     <!-- MODAL 3: ARTICLE / INSIGHT READER MODAL                   -->
     <!-- ========================================================= -->
-    <div id="article-details-modal" class="fixed inset-0 z-[500] bg-[#F5F1E9] transform translate-y-full transition-transform duration-200 flex flex-col" role="dialog" aria-modal="true" aria-labelledby="modal-article-title">
+    <div id="article-details-modal" class="fixed inset-0 z-[500] bg-[#F5F1E9] hidden translate-y-full transition-transform duration-200 flex-col" role="dialog" aria-modal="true" aria-labelledby="modal-article-title">
         <div class="modal-header-bar w-full bg-white/95 backdrop-blur-md border-b border-[#E8E2D8] flex justify-between items-center py-4 px-5 sm:px-8 lg:px-12 flex-shrink-0">
             <a href="#top" class="consultant-home-trigger flex items-center cursor-pointer">
                 <span class="font-serif text-[18px] font-semibold tracking-[0.06em] text-ink text-[#111111]">The Property Journal by Kiaan Roy</span>
@@ -1838,7 +1845,7 @@
     <!-- ========================================================= -->
     <!-- MODAL 4: TEXT / POLICY / LEGAL MODAL                      -->
     <!-- ========================================================= -->
-    <div id="text-modal" class="fixed inset-0 z-[500] bg-[#F5F1E9] transform translate-y-full transition-transform duration-200 flex flex-col" role="dialog" aria-modal="true" aria-labelledby="text-modal-title">
+    <div id="text-modal" class="fixed inset-0 z-[500] bg-[#F5F1E9] hidden translate-y-full transition-transform duration-200 flex-col" role="dialog" aria-modal="true" aria-labelledby="text-modal-title">
         <div class="modal-header-bar w-full bg-white/95 backdrop-blur-md border-b border-[#E8E2D8] flex justify-between items-center py-4 px-5 sm:px-8 lg:px-12 flex-shrink-0">
             <a href="#top" class="consultant-home-trigger flex items-center gap-3 cursor-pointer">
                 <span class="font-serif text-[18px] font-semibold tracking-[0.06em] text-ink text-[#111111]">Kiaan Roy</span>
@@ -1859,7 +1866,7 @@
     <!-- ========================================================= -->
     <!-- MODAL 5: MY PROPERTY SHORTLIST (localStorage)             -->
     <!-- ========================================================= -->
-    <div id="shortlist-modal" class="fixed inset-0 z-[450] bg-[#F5F1E9] transform translate-y-full transition-transform duration-200 flex flex-col" role="dialog" aria-modal="true" aria-label="My Property Shortlist">
+    <div id="shortlist-modal" class="fixed inset-0 z-[450] bg-[#F5F1E9] hidden translate-y-full transition-transform duration-200 flex-col" role="dialog" aria-modal="true" aria-label="My Property Shortlist">
         <div class="modal-header-bar w-full bg-white/95 backdrop-blur-md border-b border-[#E8E2D8] flex justify-between items-center py-4 px-5 sm:px-8 lg:px-12 flex-shrink-0">
             <div class="flex items-center gap-3">
                 <span class="font-serif text-[20px] text-ink text-[#111111]">My Property Shortlist</span>
@@ -1885,7 +1892,7 @@
     <!-- ========================================================= -->
     <!-- MODAL 6: PROPERTY COMPARISON STUDIO (Up to 3 Properties)  -->
     <!-- ========================================================= -->
-    <div id="compare-modal" class="fixed inset-0 z-[450] bg-[#F5F1E9] transform translate-y-full transition-transform duration-200 flex flex-col" role="dialog" aria-modal="true" aria-label="Property Comparison Studio">
+    <div id="compare-modal" class="fixed inset-0 z-[450] bg-[#F5F1E9] hidden translate-y-full transition-transform duration-200 flex-col" role="dialog" aria-modal="true" aria-label="Property Comparison Studio">
         <div class="modal-header-bar w-full bg-white/95 backdrop-blur-md border-b border-[#E8E2D8] flex justify-between items-center py-4 px-5 sm:px-8 lg:px-12 flex-shrink-0">
             <div class="flex items-center gap-3">
                 <span class="font-serif text-[20px] text-ink text-[#111111]">Property Comparison Studio</span>
@@ -2374,9 +2381,13 @@
             const el = document.getElementById(modalId);
             if (!el) return;
             const alreadyOpen = activeModals.includes(modalId);
+            el.classList.remove('hidden');
+            el.classList.add('flex');
+            void el.offsetWidth;
             el.classList.remove('translate-y-full');
             const scrollBody = el.querySelector('.overflow-y-auto');
             if (scrollBody) {
+                scrollBody.scrollTop = 0;
                 scrollBody.classList.remove('modal-open-animate');
                 void scrollBody.offsetWidth;
                 scrollBody.classList.add('modal-open-animate');
@@ -2393,7 +2404,15 @@
 
         window.closeModalUI = function(modalId, fromPopState = false) {
             const el = document.getElementById(modalId);
-            if (el) el.classList.add('translate-y-full');
+            if (el) {
+                el.classList.add('translate-y-full');
+                setTimeout(() => {
+                    if (el.classList.contains('translate-y-full')) {
+                        el.classList.add('hidden');
+                        el.classList.remove('flex');
+                    }
+                }, 210);
+            }
             const idx = activeModals.indexOf(modalId);
             const wasOpen = idx > -1;
             if (wasOpen) activeModals.splice(idx, 1);
@@ -2408,7 +2427,10 @@
         window.closeAllModals = function(fromPopState = false) {
             ['view-all-modal', 'property-details-modal', 'article-details-modal', 'text-modal', 'shortlist-modal', 'compare-modal'].forEach(id => {
                 const el = document.getElementById(id);
-                if (el) el.classList.add('translate-y-full');
+                if (el) {
+                    el.classList.add('translate-y-full', 'hidden');
+                    el.classList.remove('flex');
+                }
             });
             const lb = document.getElementById('gallery-lightbox');
             if (lb) {
